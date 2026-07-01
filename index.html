@@ -167,6 +167,20 @@
             </article>
             <article class="service-card reveal">
               <span class="icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.4" /><path d="M12 3v3" /><path d="M12 18v3" /><path d="M3 12h3" /><path d="M18 12h3" /><path d="M6 6l2 2" /><path d="M16 16l2 2" /></svg>
+              </span>
+              <h3>Service de Cabezal Laser</h3>
+              <p>Intervencion sobre el cabezal laser: revision de lentes, diagnostico y recuperacion del rendimiento de corte.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 20l4-4" /><path d="M7 13l4 4" /><path d="M11 9l7-7 3 3-7 7z" /><path d="M13 7l3 3" /></svg>
+              </span>
+              <h3>Limpieza Tecnica</h3>
+              <p>Limpieza y revision tecnica del equipo para sostener condiciones optimas de funcionamiento y estabilidad.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="icon-wrap" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M4 7h10" /><path d="M18 7h2" /><path d="M4 17h2" /><path d="M10 17h10" /><circle cx="16" cy="7" r="2" /><circle cx="8" cy="17" r="2" /></svg>
               </span>
               <h3>Parametrizacion</h3>
@@ -251,84 +265,164 @@
       <section class="gallery section-dark" id="galeria">
         <div class="container">
           <div class="section-heading wide">
-            <p class="eyebrow reveal">Galeria multimedia</p>
-            <h2 class="section-title reveal">Contenido tecnico real, listo para mostrar en formato portfolio</h2>
+            <p class="eyebrow reveal">Trabajos reales</p>
+            <h2 class="section-title reveal">Portfolio tecnico de intervenciones sobre equipos laser</h2>
             <p class="section-lead reveal">
-              Estructura preparada para videos de diagnosticos, mantenimientos, parametrizaciones, upgrades y capacitaciones.
+              Service de cabezal, limpieza tecnica, capacitacion de operadores y trabajos complementarios documentados
+              en planta. Tocá cada trabajo para ver el video.
             </p>
           </div>
 
-          <div class="video-grid">
-            <article class="video-card video-featured reveal" data-video-src="videos/diagnostico-laser.mp4">
-              <img src="assets/hero-laser-machine.png" alt="Video destacado de diagnostico en maquina laser" />
-              <div class="video-content">
-                <span class="play-indicator" aria-hidden="true"></span>
-                <p>Video destacado</p>
-                <h3>Diagnostico de falla compleja</h3>
-              </div>
-            </article>
-            <article class="video-card reveal" data-video-src="videos/mantenimiento-preventivo.mp4">
-              <img src="assets/technician-laser-service.png" alt="Video de mantenimiento preventivo laser" />
-              <div class="video-content">
-                <span class="play-indicator" aria-hidden="true"></span>
-                <p>Mantenimiento</p>
-                <h3>Rutina preventiva</h3>
-              </div>
-            </article>
-            <article class="video-card reveal" data-video-src="videos/parametrizacion-corte.mp4">
-              <img src="assets/hero-laser-machine.png" alt="Video de parametrizacion de corte laser" />
-              <div class="video-content">
-                <span class="play-indicator" aria-hidden="true"></span>
-                <p>Proceso</p>
-                <h3>Parametrizacion de corte</h3>
-              </div>
-            </article>
-            <article class="video-card reveal" data-video-src="videos/capacitacion-operadores.mp4">
-              <img src="assets/technician-laser-service.png" alt="Video de capacitacion de operadores" />
-              <div class="video-content">
-                <span class="play-indicator" aria-hidden="true"></span>
-                <p>Capacitacion</p>
-                <h3>Operadores en planta</h3>
-              </div>
-            </article>
-            <article class="video-card reveal" data-video-src="videos/upgrade-fuente-laser.mp4">
-              <img src="assets/hero-laser-machine.png" alt="Video de upgrade de fuente laser" />
-              <div class="video-content">
-                <span class="play-indicator" aria-hidden="true"></span>
-                <p>Upgrade</p>
-                <h3>Fuente laser</h3>
-              </div>
-            </article>
+          <div class="reel-grid">
+            <button
+              type="button"
+              class="reel-card reveal"
+              data-video="videos/service-cabezal.mp4"
+              data-title="Service de cabezal laser"
+              aria-label="Reproducir video: Service de cabezal laser"
+            >
+              <img
+                class="reel-media"
+                src="assets/posters/service-cabezal.jpg"
+                alt="Tecnico de Industrial CDM revisando los lentes internos del cabezal laser"
+                loading="lazy"
+                decoding="async"
+                width="720"
+                height="1280"
+              />
+              <span class="reel-shade" aria-hidden="true"></span>
+              <span class="reel-tag reel-tag-blue">Servicio tecnico</span>
+              <span class="reel-time">1:01</span>
+              <span class="reel-play" aria-hidden="true"></span>
+              <span class="reel-info">
+                <strong>Service de cabezal laser</strong>
+                <small>Intervencion sobre cabezal laser para diagnostico, mantenimiento y recuperacion del rendimiento del equipo.</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="reel-card reveal"
+              data-video="videos/limpieza-laser.mp4"
+              data-title="Limpieza tecnica de maquina laser"
+              aria-label="Reproducir video: Limpieza tecnica de maquina laser"
+            >
+              <img
+                class="reel-media"
+                src="assets/posters/limpieza-laser.jpg"
+                alt="Tecnico realizando limpieza y revision tecnica en el tablero de una maquina laser"
+                loading="lazy"
+                decoding="async"
+                width="720"
+                height="1280"
+              />
+              <span class="reel-shade" aria-hidden="true"></span>
+              <span class="reel-tag reel-tag-blue">Mantenimiento</span>
+              <span class="reel-time">1:48</span>
+              <span class="reel-play" aria-hidden="true"></span>
+              <span class="reel-info">
+                <strong>Limpieza tecnica de maquina laser</strong>
+                <small>Limpieza y revision tecnica para mantener el equipo en condiciones optimas de funcionamiento.</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="reel-card reveal"
+              data-video="videos/capacitacion-operadores.mp4"
+              data-title="Capacitacion tecnica para operadores"
+              aria-label="Reproducir video: Capacitacion tecnica para operadores"
+            >
+              <img
+                class="reel-media"
+                src="assets/posters/capacitacion-operadores.jpg"
+                alt="Maquina laser HSG en operacion durante una capacitacion tecnica de Industrial CDM"
+                loading="lazy"
+                decoding="async"
+                width="720"
+                height="1280"
+              />
+              <span class="reel-shade" aria-hidden="true"></span>
+              <span class="reel-tag reel-tag-blue">Capacitacion</span>
+              <span class="reel-time">1:08</span>
+              <span class="reel-play" aria-hidden="true"></span>
+              <span class="reel-info">
+                <strong>Capacitacion tecnica para operadores</strong>
+                <small>Formacion practica sobre uso, seguridad, mantenimiento basico y buenas practicas de trabajo.</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="reel-card reel-card-special reveal"
+              data-video="videos/extractor-gases.mp4"
+              data-title="Instalacion de extractor de gases"
+              aria-label="Reproducir video: Instalacion de extractor de gases"
+            >
+              <img
+                class="reel-media"
+                src="assets/posters/extractor-gases.jpg"
+                alt="Instalacion de extractor de gases sobre una maquina laser industrial"
+                loading="lazy"
+                decoding="async"
+                width="720"
+                height="1280"
+              />
+              <span class="reel-shade" aria-hidden="true"></span>
+              <span class="reel-tag reel-tag-orange">Trabajos especiales</span>
+              <span class="reel-time">1:13</span>
+              <span class="reel-play" aria-hidden="true"></span>
+              <span class="reel-info">
+                <strong>Instalacion de extractor de gases</strong>
+                <small>Solucion complementaria para mejorar la extraccion, seguridad y condiciones operativas del entorno de produccion.</small>
+              </span>
+            </button>
           </div>
+
+          <p class="reel-note reveal">
+            Ademas del servicio sobre maquinas laser, <strong>Industrial CDM realiza trabajos complementarios</strong>
+            segun la necesidad de cada cliente: extraccion de gases, mejoras de seguridad y soluciones a medida en planta.
+          </p>
         </div>
       </section>
+
+      <div class="video-modal" data-video-modal hidden>
+        <div class="video-modal__backdrop" data-video-close></div>
+        <div class="video-modal__dialog" role="dialog" aria-modal="true" aria-label="Reproductor de video">
+          <button type="button" class="video-modal__close" data-video-close aria-label="Cerrar video">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+          </button>
+          <p class="video-modal__title" data-video-title></p>
+          <video class="video-modal__player" data-video-player controls playsinline preload="metadata"></video>
+        </div>
+      </div>
 
       <section class="future-assets section-panel" id="casos-marcas">
         <div class="container future-layout">
           <div class="section-heading">
-            <p class="eyebrow reveal">Material real futuro</p>
-            <h2 class="section-title reveal">Estructura lista para casos de exito y marcas</h2>
+            <p class="eyebrow reveal">Casos y trabajos especiales</p>
+            <h2 class="section-title reveal">Intervenciones reales sobre equipos en produccion</h2>
             <p class="section-lead reveal">
-              Cuando Gustavo comparta material real, esta zona permite sumar trabajos documentados, resultados medibles
-              y marcas de equipos o empresas con las que trabaja Industrial CDM.
+              Trabajamos sobre maquinas laser en planta con foco en resultado tecnico: recuperar precision, sostener la
+              produccion y resolver necesidades complementarias segun cada cliente.
             </p>
           </div>
 
           <div class="future-grid">
             <article class="future-card reveal">
               <span>01</span>
-              <h3>Videos reales de trabajos</h3>
-              <p>Carpeta preparada en <strong>videos/</strong> y cards conectables desde la galeria multimedia.</p>
+              <h3>Trabajos complementarios</h3>
+              <p>Instalacion de extractores de gases, mejoras de seguridad y <strong>soluciones a medida</strong> segun la necesidad de cada planta.</p>
             </article>
             <article class="future-card reveal">
               <span>02</span>
-              <h3>Casos de exito</h3>
-              <p>Espacio listo para documentar problema, intervencion, resultado y mejora productiva.</p>
+              <h3>Casos documentados</h3>
+              <p>Service de cabezal, limpieza tecnica y puesta a punto con <strong>diagnostico, intervencion y resultado</strong> registrados en video.</p>
             </article>
             <article class="future-card reveal">
               <span>03</span>
               <h3>Marcas y equipos</h3>
-              <p>Grilla preparada para cargar fabricantes, modelos, fuentes laser y tecnologias atendidas.</p>
+              <p>Experiencia sobre multiples tecnologias de corte laser: <strong>HSG, Senfeng, EETO</strong> y otras marcas industriales.</p>
             </article>
           </div>
         </div>
