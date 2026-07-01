@@ -116,14 +116,55 @@ document.querySelectorAll(".magnetic").forEach((button) => {
   });
 });
 
-document.querySelectorAll(".video-card").forEach((card) => {
-  card.addEventListener("click", () => {
-    const source = card.dataset.videoSrc;
+const videoModal = document.querySelector("[data-video-modal]");
+const videoPlayer = videoModal?.querySelector("[data-video-player]");
+const videoTitle = videoModal?.querySelector("[data-video-title]");
+const reelCards = document.querySelectorAll(".reel-card");
+let lastFocusedCard = null;
 
-    if (!source) return;
+const openVideoModal = (card) => {
+  if (!videoModal || !videoPlayer) return;
 
-    card.classList.add("is-selected");
-    setTimeout(() => card.classList.remove("is-selected"), 420);
-    console.info(`Video placeholder listo para conectar: ${source}`);
-  });
+  const source = card.dataset.video;
+  if (!source) return;
+
+  lastFocusedCard = card;
+  videoPlayer.src = source;
+  if (videoTitle) videoTitle.textContent = card.dataset.title || "";
+
+  videoModal.hidden = false;
+  document.body.classList.add("nav-open");
+
+  const playAttempt = videoPlayer.play();
+  if (playAttempt && typeof playAttempt.catch === "function") {
+    playAttempt.catch(() => {});
+  }
+
+  videoModal.querySelector(".video-modal__close")?.focus();
+};
+
+const closeVideoModal = () => {
+  if (!videoModal || videoModal.hidden) return;
+
+  videoPlayer?.pause();
+  if (videoPlayer) {
+    videoPlayer.removeAttribute("src");
+    videoPlayer.load();
+  }
+
+  videoModal.hidden = true;
+  document.body.classList.remove("nav-open");
+  lastFocusedCard?.focus();
+};
+
+reelCards.forEach((card) => {
+  card.addEventListener("click", () => openVideoModal(card));
+});
+
+videoModal?.querySelectorAll("[data-video-close]").forEach((el) => {
+  el.addEventListener("click", closeVideoModal);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeVideoModal();
 });
